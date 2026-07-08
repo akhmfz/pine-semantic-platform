@@ -8,7 +8,7 @@ from .budget import SimpleBudget
 from .builder import build_context
 from .profiles import PROFILES
 from .compiler import compile_prompt
-from pine_query import SemanticDB
+from .. import SemanticDB
 
 
 class ContextAssembler:

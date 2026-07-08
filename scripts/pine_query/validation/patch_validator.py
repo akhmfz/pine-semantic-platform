@@ -16,7 +16,7 @@ from .checks import CheckResult, get_registry, skip_checks, only_checks
 from .risk_scorer import assess
 from .report_writer import write as write_report, write_json
 from .artifacts import snapshot as snap, write_manifest, VALIDATOR_VERSION
-from pine_query.semantic_diff import diff
+from ..semantic_diff import diff
 
 BASELINE_DIR = ".pine-validate"
 

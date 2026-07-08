@@ -1,7 +1,7 @@
 """Context Assembly Engine — task → deterministic context → compiled prompt.
 
 Usage:
-    from pine_query.context import ContextAssembler
+    from .assembler import ContextAssembler
     from pine_query import SemanticDB
 
     db = SemanticDB("/project")

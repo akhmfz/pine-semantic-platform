@@ -18,8 +18,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from pine_query.validation import PatchValidator
-from pine_query.validation.checks import get_registry
+from scripts.pine_query.validation import PatchValidator
+from scripts.pine_query.validation.checks import get_registry
 
 
 def main():

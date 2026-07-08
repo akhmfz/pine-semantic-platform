@@ -37,9 +37,9 @@ def _build_envelope(query: str, result, project: str) -> dict:
 
 
 def main():
-    from pine_query import SemanticDB
-    from pine_query.queries import QUERY_REGISTRY
-    from pine_query.formatter import FORMATTERS
+    from scripts.pine_query import SemanticDB
+    from scripts.pine_query.queries import QUERY_REGISTRY
+    from scripts.pine_query.formatter import FORMATTERS
 
     parser = argparse.ArgumentParser(
         description="Pine Semantic Query Engine",

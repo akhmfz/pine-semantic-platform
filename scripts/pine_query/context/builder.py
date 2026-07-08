@@ -1,6 +1,6 @@
 """ContextBuilder — ranked entities → Context Object with full metadata."""
 
-from pine_query.queries import QUERY_REGISTRY
+from ..queries import QUERY_REGISTRY
 
 
 def _get_source_snippet(db, name: str, module: str, max_lines: int = 30) -> str:

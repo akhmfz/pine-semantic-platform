@@ -29,7 +29,7 @@ def expand_neighbors(db, entities: list[dict], depth: int = 2) -> list[dict]:
     Returns flat list with dedup + decayed scores.
     """
     from collections import defaultdict
-    from pine_query.queries import QUERY_REGISTRY
+    from ..queries import QUERY_REGISTRY
 
     expanded = {}
     seen_ids = set()

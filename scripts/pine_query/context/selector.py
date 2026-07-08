@@ -1,6 +1,6 @@
 """SemanticSelector — intent → candidate entities via QUERY_REGISTRY search."""
 
-from pine_query.queries import QUERY_REGISTRY
+from ..queries import QUERY_REGISTRY
 
 
 def select(db, intent: dict) -> list[dict]:

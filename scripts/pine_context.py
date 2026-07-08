@@ -14,9 +14,9 @@ import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from pine_query import SemanticDB
-from pine_query.context import ContextAssembler, PROFILES
-from pine_query.context.compiler import compile_prompt
+from scripts.pine_query import SemanticDB
+from scripts.pine_query.context import ContextAssembler, PROFILES
+from scripts.pine_query.context.compiler import compile_prompt
 
 
 def main():
