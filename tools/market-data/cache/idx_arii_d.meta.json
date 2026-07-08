@@ -1,0 +1,13 @@
+{
+  "symbol": "ARII",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:07:56.659129",
+  "sha256": "90988792a5a67724ac091e163658bd692d3599a5af35a0f3252875c66ffb4481",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

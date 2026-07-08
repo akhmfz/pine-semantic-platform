@@ -1,0 +1,13 @@
+{
+  "symbol": "BBNI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:12.920624",
+  "sha256": "9ac0036984689033ad3e41e78a94d59d9bb6fac221a4190463dc80dfbf6aff42",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

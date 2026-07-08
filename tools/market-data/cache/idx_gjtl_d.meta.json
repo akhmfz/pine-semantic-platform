@@ -1,0 +1,13 @@
+{
+  "symbol": "GJTL",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:10.258483",
+  "sha256": "0fc16263354035a73e135f55b08b9419c9b7a76235fe0666288c6480664429b7",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

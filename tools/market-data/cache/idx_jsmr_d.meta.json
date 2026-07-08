@@ -1,0 +1,13 @@
+{
+  "symbol": "JSMR",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:39.876517",
+  "sha256": "3e51f8f16d608ec6b3377baf1e2d5fbeaa493db5bc72a40acab0b41204a687eb",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

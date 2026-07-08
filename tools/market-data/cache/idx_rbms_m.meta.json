@@ -1,0 +1,13 @@
+{
+  "symbol": "RBMS",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:49.952297",
+  "sha256": "dcd4e326ac0ba8cefe3f6e58e6b63f473e281bf30b0fdfa3071c9de623ccbcd3",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

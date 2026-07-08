@@ -1,0 +1,13 @@
+{
+  "symbol": "UNVR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:00.118062",
+  "sha256": "c34239a2139c3afbb1eea95b9444f8b63bf3ac8a99ac7b985156b0dc27021a95",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

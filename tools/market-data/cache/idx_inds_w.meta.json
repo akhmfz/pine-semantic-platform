@@ -1,0 +1,13 @@
+{
+  "symbol": "INDS",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:28.847730",
+  "sha256": "75cbcc890b35be22f5dd0693aae52d8e5523380c08f191fd8d7c05683e2804f3",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

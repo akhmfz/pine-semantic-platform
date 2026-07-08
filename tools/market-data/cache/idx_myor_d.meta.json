@@ -1,0 +1,13 @@
+{
+  "symbol": "MYOR",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:25.121634",
+  "sha256": "3406d2291328faa7e6f384bf70db54d25469236217e0187d606bcf405735a8c9",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

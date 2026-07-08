@@ -1,0 +1,13 @@
+{
+  "symbol": "STTP",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 243,
+  "fetched_at": "2026-07-09T00:11:18.300505",
+  "sha256": "4e181a62309fa96a90d916b0ad43968dfb1c4a2ea4d58300cf6ea5eea658ee9a",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-07 00:00:00"
+  }
+}

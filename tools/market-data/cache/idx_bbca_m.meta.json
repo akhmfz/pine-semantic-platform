@@ -1,0 +1,13 @@
+{
+  "symbol": "BBCA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:06.741897",
+  "sha256": "bc550f5e8e7f8d0839baf4ca9c2a37f883097ef909c555871198986ddfa5b0d4",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

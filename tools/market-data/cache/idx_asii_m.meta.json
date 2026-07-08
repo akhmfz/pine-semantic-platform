@@ -1,0 +1,13 @@
+{
+  "symbol": "ASII",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:07:58.049531",
+  "sha256": "8bf15ab182d01eff0a4fc42abc8689563bcdd0010b389731464a28c1b70eb6c4",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "ANJT",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:07:56.157453",
+  "sha256": "c36a80d07339a6c35ccb9bfa0408773b03df943ea3b4f4033833c1fb28717652",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

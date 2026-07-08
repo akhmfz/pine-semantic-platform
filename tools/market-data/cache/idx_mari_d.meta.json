@@ -1,0 +1,13 @@
+{
+  "symbol": "MARI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 243,
+  "fetched_at": "2026-07-09T00:09:59.320191",
+  "sha256": "c1481b0f9fb28ea3ac3a54aa7259d1ce0fec3b51b7c983ef66ad620b09889e5a",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-07 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "BNGA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:23.998501",
+  "sha256": "7904fb4982552b4345d2180823965188961256056c95c29e2690bb79e6267b55",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

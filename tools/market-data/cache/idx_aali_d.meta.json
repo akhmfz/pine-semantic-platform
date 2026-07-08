@@ -1,0 +1,13 @@
+{
+  "symbol": "AALI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:30.914088",
+  "sha256": "098fd39c879a611e92db68ead1073d8478100bc30e9144d6bda0dae441f6dfe5",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

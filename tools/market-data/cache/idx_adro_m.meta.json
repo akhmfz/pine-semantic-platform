@@ -1,0 +1,13 @@
+{
+  "symbol": "ADRO",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:07:53.439609",
+  "sha256": "04d894a042580888c5b384596ab12850af6a0271e354008ae58d7a04681683c4",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

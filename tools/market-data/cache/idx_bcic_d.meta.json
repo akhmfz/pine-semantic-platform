@@ -1,0 +1,13 @@
+{
+  "symbol": "BCIC",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:09.870883",
+  "sha256": "42dddbb8f10b68a77b6edfcd0885a6d31864b3cbcb265e8a55f1319c94eff35a",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

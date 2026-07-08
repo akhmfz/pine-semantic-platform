@@ -1,0 +1,13 @@
+{
+  "symbol": "INDF",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:27.394206",
+  "sha256": "23649c2cdb6030f5678e991184c43de7224fb57ec5322824f68fee961cd5a2ff",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "IBST",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:24.096774",
+  "sha256": "ce90ee8ea3fa602bfb3ad8f2a21a9177048106bef045d95ca2932d7f987fb5a8",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

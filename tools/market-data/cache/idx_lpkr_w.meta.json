@@ -1,0 +1,13 @@
+{
+  "symbol": "LPKR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:54.577998",
+  "sha256": "8e8cda85c584a6bdf2b3b85de8aa474019dffe3c08a61554be2fc3a7b2487dfc",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

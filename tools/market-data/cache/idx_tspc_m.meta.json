@@ -1,0 +1,13 @@
+{
+  "symbol": "TSPC",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:37.009319",
+  "sha256": "7a6394f86d37965aaf89a94383c0bd1394eb3d4dc2c669de2813df2b2ecdcc70",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

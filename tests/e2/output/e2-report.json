@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "dataset": "idx80_20260708.csv",
+    "provider": "yfinance",
+    "symbols": 168,
+    "rows": 65001,
+    "timeframes": [
+      "D",
+      "W",
+      "M"
+    ],
+    "generated_at": "2026-07-09T00:30:28.304779",
+    "rfc": "P1-2",
+    "pipeline": "pine-semantic-platform/tests/e2",
+    "params": {
+      "weights": {
+        "primary": 50.0,
+        "secondary": 35.0,
+        "tertiary": 15.0
+      },
+      "alpha": 0.7,
+      "max_penalty": 0.25,
+      "hysteresis": 10.0,
+      "baseline_weights": {
+        "trend": 30,
+        "momentum": 30,
+        "volatility": 20,
+        "volume": 20
+      }
+    }
+  },
+  "validation": {
+    "total_rows": 65001,
+    "unique_tickers": [
+      "aali",
+      "ades",
+      "admr",
+      "adro",
+      "agro",
+      "anjt",
+      "arii",
+      "asii",
+      "asri",
+      "assa",
+      "auto",
+      "babp",
+      "baca",
+      "bapa",
+      "bbca",
+      "bbni",
+      "bbri",
+      "bbtn",
+      "bcic",
+      "bdmn",
+      "bgtg",
+      "bipp",
+      "bird",
+      "bisi",
+      "bjbr",
+      "bjtm",
+      "bksl",
+      "bksw",
+      "bmri",
+      "bnga",
+      "bnli",
+      "bptr",
+      "bsde",
+      "bsim",
+      "btpn",
+      "buka",
+      "bumi",
+      "byan",
+      "camp",
+      "cars",
+      "cleo",
+      "coco",
+      "ctra",
+      "dcii",
+      "dlta",
+      "dnar",
+      "doid",
+      "dsng",
+      "duti",
+      "dvla",
+      "elty",
+      "emde",
+      "emtk",
+      "excl",
+      "foru",
+      "gama",
+      "gems",
+      "ggrm",
+      "giaa",
+      "gjtl",
+      "gmtd",
+      "goll",
+      "goto",
+      "gpra",
+      "hdit",
+      "heal",
+      "hexa",
+      "hmsp",
+      "hrum",
+      "ibst",
+      "icbp",
+      "inaf",
+      "indf",
+      "inds",
+      "indx",
+      "indy",
+      "inpc",
+      "irra",
+      "isat",
+      "itmg",
+      "jawa",
+      "jrpt",
+      "jsmr",
+      "kaef",
+      "kbli",
+      "kblm",
+      "keen",
+      "kija",
+      "kkgi",
+      "klbf",
+      "kren",
+      "lion",
+      "lpin",
+      "lpkr",
+      "lrna",
+      "lsip",
+      "luck",
+      "mari",
+      "masb",
+      "maya",
+      "mcas",
+      "merk",
+      "meta",
+      "mgro",
+      "mika",
+      "mira",
+      "miti",
+      "mlpt",
+      "mpmx",
+      "mtdl",
+      "mtel",
+      "myoh",
+      "myor",
+      "nice",
+      "nisp",
+      "nobu",
+      "palm",
+      "pani",
+      "pbrx",
+      "peha",
+      "pnbn",
+      "prim",
+      "ptba",
+      "ptdu",
+      "pwon",
+      "pyfa",
+      "ratu",
+      "rbms",
+      "roti",
+      "safe",
+      "sage",
+      "sdmu",
+      "sdra",
+      "sido",
+      "simp",
+      "skbm",
+      "sklt",
+      "smar",
+      "smdr",
+      "smmt",
+      "smra",
+      "smsm",
+      "soho",
+      "srsn",
+      "ssms",
+      "sttp",
+      "suli",
+      "tamu",
+      "tapg",
+      "taxi",
+      "tbig",
+      "tbla",
+      "tele",
+      "tfco",
+      "tlkm",
+      "toba",
+      "towr",
+      "tris",
+      "tspc",
+      "ultj",
+      "unsp",
+      "unvr",
+      "voks",
+      "wgsh",
+      "wifi",
+      "wins",
+      "yelo",
+      "zbra"
+    ],
+    "date_range": {
+      "min": "2016-10-31",
+      "max": "2026-07-08"
+    },
+    "errors": [],
+    "warnings": [],
+    "valid": true
+  },
+  "scoring": {
+    "baseline_stats": {
+      "mean": 50.9335,
+      "median": 47.2595,
+      "std": 15.4082,
+      "min": 19.4415,
+      "max": 89.2088
+    },
+    "mtf_stats": {
+      "mean": 45.6928,
+      "median": 42.5698,
+      "std": 14.2949,
+      "min": 15.3088,
+      "max": 86.668
+    },
+    "valid_tickers": 168
+  },
+  "kpis": {
+    "persistence": {
+      "description": "Mean run length of consecutive same-direction signals",
+      "result": {
+        "baseline": {
+          "mean": 3.865985345160046,
+          "median": 2.0,
+          "std": 4.91779433106965,
+          "min": 1.0,
+          "max": 93.0,
+          "count": 5186
+        },
+        "mtf": {
+          "mean": 7.334486010688463,
+          "median": 3.0,
+          "std": 12.342616343772717,
+          "min": 1.0,
+          "max": 213.0,
+          "count": 3181
+        },
+        "ratio": 1.9,
+        "delta_pct": 89.7
+      }
+    },
+    "forward_return": {
+      "description": "Forward return of scores for N=[3,5,10] days at top-20% scores",
+      "result": {
+        "n3": {
+          "baseline": {
+            "mean": -8.545164204576857,
+            "median": -5.108477392427995,
+            "std": 14.249866993191073,
+            "count": 9759,
+            "min": -69.8601011099806,
+            "max": 44.74852630667625
+          },
+          "mtf": {
+            "mean": -6.347723332747107,
+            "median": -3.2277713896496936,
+            "std": 13.034383898000584,
+            "count": 9380,
+            "min": -67.41479814579625,
+            "max": 54.91794619278386
+          },
+          "delta_pp": 2.2,
+          "improvement_pct": 25.7
+        },
+        "n5": {
+          "baseline": {
+            "mean": -11.790381880725004,
+            "median": -7.759836790979742,
+            "std": 16.34547617349722,
+            "count": 9726,
+            "min": -71.86220520674652,
+            "max": 36.64884839799879
+          },
+          "mtf": {
+            "mean": -9.282290380224104,
+            "median": -5.92858693502433,
+            "std": 15.351283030634267,
+            "count": 9335,
+            "min": -73.26010743790607,
+            "max": 49.06791433445047
+          },
+          "delta_pp": 2.51,
+          "improvement_pct": 21.3
+        },
+        "n10": {
+          "baseline": {
+            "mean": -17.193188055612637,
+            "median": -13.789787203006746,
+            "std": 19.006694377993114,
+            "count": 9634,
+            "min": -72.27468877368588,
+            "max": 40.81558473361547
+          },
+          "mtf": {
+            "mean": -15.250685369390316,
+            "median": -12.472160605032643,
+            "std": 18.65150124403692,
+            "count": 9230,
+            "min": -68.03628639754282,
+            "max": 72.39978635161188
+          },
+          "delta_pp": 1.94,
+          "improvement_pct": 11.3
+        }
+      }
+    },
+    "rank_correlation": {
+      "description": "Daily Spearman rank correlation between baseline and MTF scores",
+      "result": {
+        "mean_rho": 0.9411,
+        "p_value": 0.0,
+        "count": 45614,
+        "std_error": 0.0016,
+        "ci_95": 0.0031,
+        "interpretation": "healthy_upper"
+      }
+    },
+    "whipsaw": {
+      "description": "Signal reversal frequency (BUY\u2192SELL\u2192BUY within 3 bars)",
+      "result": {
+        "baseline": {
+          "flips": 1,
+          "rate_pct": 0.0
+        },
+        "mtf": {
+          "flips": 0,
+          "rate_pct": 0.0
+        },
+        "reduction_pct": 100.0,
+        "target_met": true
+      }
+    },
+    "stability": {
+      "description": "% of days with >10pt day-over-day score change (lower = better)",
+      "result": {
+        "baseline": {
+          "unstable_bars": 7395,
+          "total_bars": 45446,
+          "rate_pct": 16.27
+        },
+        "mtf": {
+          "unstable_bars": 4129,
+          "total_bars": 45446,
+          "rate_pct": 9.09
+        },
+        "improvement_pct": 44.2,
+        "target_met": true
+      }
+    },
+    "churn": {
+      "description": "Signal churn rate \u2014 how often signals change state (lower = better)",
+      "result": {
+        "baseline": {
+          "flips": 9988,
+          "total": 45446,
+          "churn_rate_pct": 21.98
+        },
+        "mtf": {
+          "flips": 6031,
+          "total": 45446,
+          "churn_rate_pct": 13.27
+        },
+        "reduction_pct": 39.6,
+        "target_met": true
+      }
+    },
+    "coverage": {
+      "description": "% of stocks where MTF meaningfully changes the score",
+      "result": {
+        "coverage_pct": 100.0,
+        "affected_stocks": 168,
+        "total_stocks": 168,
+        "mean_abs_delta": 5.95,
+        "top_affected": [
+          "bbri",
+          "klbf",
+          "jsmr",
+          "indf",
+          "pwon"
+        ],
+        "least_affected": [
+          "soho",
+          "skbm",
+          "luck",
+          "bapa",
+          "sdmu"
+        ],
+        "target_met": true
+      }
+    }
+  },
+  "stats": {
+    "n_baseline": 45614,
+    "n_mtf": 45614,
+    "baseline": {
+      "mean": 50.9335,
+      "median": 47.2595,
+      "std": 15.4082
+    },
+    "mtf": {
+      "mean": 45.6928,
+      "median": 42.5698,
+      "std": 14.2949
+    },
+    "delta": {
+      "absolute": -5.2407,
+      "percent": -10.29
+    },
+    "mann_whitney_u": {
+      "statistic": 830318067.0,
+      "p_value": 0.0,
+      "significant": "True",
+      "test": "Mann-Whitney U (non-parametric)",
+      "interpretation": "different distributions"
+    },
+    "welch_t": {
+      "statistic": -53.2528,
+      "p_value": 0.0,
+      "significant": "True",
+      "test": "Welch's t-test (parametric)",
+      "interpretation": "different means"
+    },
+    "ci_diff": {
+      "lower": -5.2878,
+      "upper": -5.1936,
+      "mean": -5.2407,
+      "median": -5.197,
+      "std": 5.1346,
+      "n": 45614
+    },
+    "cohens_d": -0.3526
+  },
+  "charts": [
+    "/home/Akhmfz/pine-semantic-platform/tests/e2/output/charts/score_distribution.png",
+    "/home/Akhmfz/pine-semantic-platform/tests/e2/output/charts/persistence.png",
+    "/home/Akhmfz/pine-semantic-platform/tests/e2/output/charts/rank_correlation.png",
+    "/home/Akhmfz/pine-semantic-platform/tests/e2/output/charts/churn.png"
+  ]
+}

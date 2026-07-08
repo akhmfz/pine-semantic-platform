@@ -1,0 +1,13 @@
+{
+  "symbol": "PNBN",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:38.318985",
+  "sha256": "57513961a5ed589802acf692d24d38e14917ffe2c854d0fbb7c40d65e7596340",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

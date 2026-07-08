@@ -1,0 +1,13 @@
+{
+  "symbol": "CTRA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:18.834240",
+  "sha256": "51b5f474638ff37db5ee34c41313a7bbc66e40b88ae69c5da045962f72488200",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

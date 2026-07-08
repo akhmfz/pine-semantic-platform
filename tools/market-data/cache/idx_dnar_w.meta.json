@@ -1,0 +1,13 @@
+{
+  "symbol": "DNAR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:48.876895",
+  "sha256": "87aad31dcfdd3ed7dc57edc675e40861e120ccb079e8d60d237efe5e77df06da",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "TLKM",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:31.426512",
+  "sha256": "3f21950d3254ab0f08c99ea1e33d9def6ee4d136bb07bf88ceb2c4ac26ecd61a",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

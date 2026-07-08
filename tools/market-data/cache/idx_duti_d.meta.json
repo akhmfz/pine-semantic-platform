@@ -1,0 +1,13 @@
+{
+  "symbol": "DUTI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:52.967003",
+  "sha256": "f5ee4caa5d9ac8669dc3d43361b7ad03c9c508ad27b4f084d2e6b0fe2417a12f",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "SRSN",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:15.834316",
+  "sha256": "955159b261996722c7bad2440dbc64882983de2edaccfdffdc699421f869f5f4",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

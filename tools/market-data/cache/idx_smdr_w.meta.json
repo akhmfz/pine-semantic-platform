@@ -1,0 +1,13 @@
+{
+  "symbol": "SMDR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:08.910070",
+  "sha256": "add4a49a7aa93f7b5fb6763aabea21d15e1d1a8065fd06329e4fc79dfd60cc17",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "JAWA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:37.554775",
+  "sha256": "4e41ed4b9328476e27381f01cc9c6d9c484b43af240de724dd084c3ad84d0471",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

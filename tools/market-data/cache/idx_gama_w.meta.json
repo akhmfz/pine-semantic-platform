@@ -1,0 +1,13 @@
+{
+  "symbol": "GAMA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 52,
+  "fetched_at": "2026-07-09T00:09:05.108788",
+  "sha256": "2c1aebb1ac13ac4f1b78a3277fa03f277c85e57cb2d2790b0f377327fdda65e5",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-06-29 00:00:00"
+  }
+}

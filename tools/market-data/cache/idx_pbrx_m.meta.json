@@ -1,0 +1,13 @@
+{
+  "symbol": "PBRX",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:35.437687",
+  "sha256": "a172cc05110421f67391313a9834fb2170be305e37a0567a284e739530efece6",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

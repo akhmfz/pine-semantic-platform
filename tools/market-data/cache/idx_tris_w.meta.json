@@ -1,0 +1,13 @@
+{
+  "symbol": "TRIS",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:35.139679",
+  "sha256": "57f4a1eb1c8925c0c6c749651d7041a46cef6cb5abd0376533b6a339dded6041",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

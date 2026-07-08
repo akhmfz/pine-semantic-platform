@@ -1,0 +1,13 @@
+{
+  "symbol": "BSDE",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:29.004762",
+  "sha256": "a9617b21a9e321110c31b2f05d82cd3fea58911d3970ac2bfc1c6d0f6e44275d",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

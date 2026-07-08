@@ -1,0 +1,13 @@
+{
+  "symbol": "CTRA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:45.333691",
+  "sha256": "abad1559288fb8442ed7226a495e9ee8692d99f4ad51c04dfc9de889d1eff5dc",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

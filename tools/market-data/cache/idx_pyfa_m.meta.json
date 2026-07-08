@@ -1,0 +1,13 @@
+{
+  "symbol": "PYFA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:47.222237",
+  "sha256": "d2b1ecf0d10da05bad825a87a6e40f8781d735f3bcd97d1620f43520b4a7d9b8",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

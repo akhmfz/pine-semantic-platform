@@ -1,0 +1,13 @@
+{
+  "symbol": "AALI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:07:46.558301",
+  "sha256": "ff3a74cad509fa0dac3da24a25e3d6c6727b414bebd56860c7c253b6847311d7",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

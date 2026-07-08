@@ -1,0 +1,13 @@
+{
+  "symbol": "BUKA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:32.957770",
+  "sha256": "07b127cafe95218c2f136afd6f6fa59f2ab802f1e8a2d21f40424464c0151b9b",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

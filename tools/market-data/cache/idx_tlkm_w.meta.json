@@ -1,0 +1,13 @@
+{
+  "symbol": "TLKM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:33.644742",
+  "sha256": "f24e395dc7f6c28268ee6adc740b395407d23ce99fee7332074e2c064004c223",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

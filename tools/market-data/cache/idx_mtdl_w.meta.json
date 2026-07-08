@@ -1,0 +1,13 @@
+{
+  "symbol": "MTDL",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:21.251770",
+  "sha256": "7a0284e3328071bb80ada3bf171641caba3f1b452d6c4efaac7bcd8cca0630f2",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

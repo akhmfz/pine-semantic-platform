@@ -1,0 +1,13 @@
+{
+  "symbol": "WIFI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:44.953146",
+  "sha256": "060b37c8d6a150b2424e5483820a1a9100b54c014bf12e079aed36f010f5c22c",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

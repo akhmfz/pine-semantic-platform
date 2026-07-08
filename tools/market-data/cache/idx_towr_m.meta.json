@@ -1,0 +1,13 @@
+{
+  "symbol": "TOWR",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:34.186719",
+  "sha256": "9820584bdab3e6a3df9b1306db7648ed847b76de22c2a543c756232e0a7b3bd1",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

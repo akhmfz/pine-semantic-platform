@@ -1,0 +1,13 @@
+{
+  "symbol": "PRIM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:40.554897",
+  "sha256": "addd6f8981dadcf0073fc1b587e0a83469270ade4e20660cb0e1e979f28b61d4",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

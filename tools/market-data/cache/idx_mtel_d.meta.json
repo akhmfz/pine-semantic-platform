@@ -1,0 +1,13 @@
+{
+  "symbol": "MTEL",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:22.211123",
+  "sha256": "04babc05c616005992d97836a8d6d718a766da551235c9d81bfe8d44b59cfd77",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

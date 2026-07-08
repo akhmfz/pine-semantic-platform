@@ -1,0 +1,13 @@
+{
+  "symbol": "SMMT",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:10.246650",
+  "sha256": "5bfc5625ccbd9d69950a04b1654c7df538004147b4bfb93ffe11fc4e0d59edb6",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

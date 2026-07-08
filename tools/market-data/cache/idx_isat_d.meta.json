@@ -1,0 +1,13 @@
+{
+  "symbol": "ISAT",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:49.005322",
+  "sha256": "7f349afec8a5bc49a68aef01809442155565e91f6cfee3cf28959715dbc22b4f",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

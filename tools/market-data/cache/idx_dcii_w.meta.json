@@ -1,0 +1,13 @@
+{
+  "symbol": "DCII",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:46.232604",
+  "sha256": "a879298b113d0c9dd01ecee0502db3e516ec0b12a8b81a925edac272a2a78fe6",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

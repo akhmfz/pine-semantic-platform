@@ -1,0 +1,13 @@
+{
+  "symbol": "SULI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:20.510934",
+  "sha256": "67ef472e01a21bc8a337408b11deddacf38099114e57bfa93e43673d809a7c86",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

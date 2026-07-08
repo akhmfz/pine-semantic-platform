@@ -1,0 +1,13 @@
+{
+  "symbol": "KBLI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:42.692068",
+  "sha256": "3979487ef883a849fef89f20f5369de038f6da7ebf5e726c45bd998bcce91213",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

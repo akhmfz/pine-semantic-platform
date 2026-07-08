@@ -1,0 +1,13 @@
+{
+  "symbol": "GIAA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:08.866497",
+  "sha256": "5742bccb2b39d6e0a41718e8d4ac275a2b38b6734ab5cf66bc376de2edff0218",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

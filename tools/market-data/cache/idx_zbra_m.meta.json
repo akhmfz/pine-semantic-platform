@@ -1,0 +1,13 @@
+{
+  "symbol": "ZBRA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:52.585586",
+  "sha256": "e727df27696dd63932ab446f30f84041ad2d861e8116b5fd0f936aa620c73ff6",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

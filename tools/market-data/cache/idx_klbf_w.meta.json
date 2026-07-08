@@ -1,0 +1,13 @@
+{
+  "symbol": "KLBF",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:09.515986",
+  "sha256": "112d0e8a2674a03f48eab82e1da7b4aea3c0bb7732c03823b389e59c4c6e419c",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

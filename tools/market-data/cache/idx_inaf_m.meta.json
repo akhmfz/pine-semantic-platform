@@ -1,0 +1,13 @@
+{
+  "symbol": "INAF",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:26.369697",
+  "sha256": "4c57186de94319794bfd54ced82a6f12c0e4a1bfdfe48254a2a74221cc9414bb",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

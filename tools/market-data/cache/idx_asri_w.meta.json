@@ -1,0 +1,13 @@
+{
+  "symbol": "ASRI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:07:59.040932",
+  "sha256": "128a0431f97e293d542e5536ea70eb20ba59b5c38c0d4c9774a6a02a8b95932f",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "ICBP",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:50.016359",
+  "sha256": "d4c83d3ac7892ff9b9cbe1f558ce9088c8f32ff8db7649e6049b08a88c50351c",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

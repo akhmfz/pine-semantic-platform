@@ -1,0 +1,13 @@
+{
+  "symbol": "GGRM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:07.887085",
+  "sha256": "36a059f6835c34a28893aa096206aecc84b911d40de5853a35724beb06573d66",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

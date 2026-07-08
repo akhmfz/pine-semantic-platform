@@ -1,0 +1,13 @@
+{
+  "symbol": "EMDE",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:57.472518",
+  "sha256": "2489884351513165e51027565f61252e9b6d367d87e54db1d6fcade6d9e07025",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

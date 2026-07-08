@@ -1,0 +1,13 @@
+{
+  "symbol": "IRRA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:35.320139",
+  "sha256": "b3b7eb7473ab403462092f346ce28b3b24eea64a28f637cebe2e3106dbe9876b",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

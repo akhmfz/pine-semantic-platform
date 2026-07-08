@@ -1,0 +1,13 @@
+{
+  "symbol": "META",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:09.602871",
+  "sha256": "988ae7d8cdd120141068ff3158428b2261cd5c93510ed28cf8fdee388e083baa",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

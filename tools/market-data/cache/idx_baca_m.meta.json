@@ -1,0 +1,13 @@
+{
+  "symbol": "BACA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:04.869747",
+  "sha256": "b2608df221facd6b517d084732f0c3bc19d775715b6ac3f3ed00071e59671240",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "TAXI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:24.686925",
+  "sha256": "2547ecba57fc37064e0f3a312f50bc51841208982f3ce216855d102d0bf86d8f",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

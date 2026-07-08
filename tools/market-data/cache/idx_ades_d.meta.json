@@ -1,0 +1,13 @@
+{
+  "symbol": "ADES",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:07:47.074010",
+  "sha256": "5726ec503dcca4122521a537ba77f083f80f4e56c29eca129eaa0222a4f2e1c8",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

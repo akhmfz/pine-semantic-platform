@@ -1,0 +1,13 @@
+{
+  "symbol": "MITI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:14.150023",
+  "sha256": "6d585ac1a63673b8808100030358641ee3cfade2ad88cf3d32f7d08f55be1100",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

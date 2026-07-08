@@ -1,0 +1,32 @@
+{
+  "name": "f_scoreHigher",
+  "found": true,
+  "module": "01-base",
+  "file": "/home/Akhmfz/papan-gerak/src/modules/01-base.pine",
+  "line": 225,
+  "signature": "f_scoreHigher(val, min, max)",
+  "source": "                bearColor := color.rgb(244, 67, 54)\n                neutralColor := color.rgb(255, 193, 7)\n                signalLineColor := color.rgb(158, 158, 158)\n                dimTrend := color.rgb(255, 183, 77)",
+  "called_by": [
+    {
+      "source": "src_modules_03scoring_f_trendScore",
+      "label": "f_trendScore()"
+    },
+    {
+      "source": "src_modules_03scoring_f_momentumScore",
+      "label": "f_momentumScore()"
+    },
+    {
+      "source": "module::PapanGerakStrategy::entry",
+      "label": "entry::PapanGerakStrategy"
+    }
+  ],
+  "calls": [],
+  "reads": [],
+  "writes": [],
+  "affected_modules": [
+    "03-scoring",
+    "04-ui",
+    "PapanGerakStrategy"
+  ],
+  "compact": true
+}

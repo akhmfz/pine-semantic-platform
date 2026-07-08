@@ -1,0 +1,13 @@
+{
+  "symbol": "EXCL",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:42.730630",
+  "sha256": "704bbf0fe0151376e9c96e743fd1437fcbff4fab913961625d6bf28994a73976",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

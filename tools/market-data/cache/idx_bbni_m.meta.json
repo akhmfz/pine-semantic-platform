@@ -1,0 +1,13 @@
+{
+  "symbol": "BBNI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:07.409999",
+  "sha256": "073483d5e2386603e28eb9c72c199f8f158fc1f1f87f83ec5dffa384356f387c",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

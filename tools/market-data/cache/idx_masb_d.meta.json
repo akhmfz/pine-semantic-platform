@@ -1,0 +1,13 @@
+{
+  "symbol": "MASB",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:03.348769",
+  "sha256": "2394e73e7637747c19104e1b86e86547ae5cc31a4871067ee409689bc77614ab",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

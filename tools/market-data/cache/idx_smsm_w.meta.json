@@ -1,0 +1,13 @@
+{
+  "symbol": "SMSM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:13.063902",
+  "sha256": "c6d89ebef12364a9ab3b7d51f87eb99bc33bca3c7357892a9984f9ec7b2a29ca",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

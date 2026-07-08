@@ -1,0 +1,13 @@
+{
+  "symbol": "SAFE",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:52.630153",
+  "sha256": "111334396e23540921ff4de3b7d6391e580bcf0363a65c96eab13a982132818d",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

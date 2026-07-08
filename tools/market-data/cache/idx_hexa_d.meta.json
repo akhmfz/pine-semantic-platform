@@ -1,0 +1,13 @@
+{
+  "symbol": "HEXA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:19.618731",
+  "sha256": "3c38d4030b2aaaa50cace5d6957905f63a7fb6455474a16505238919848b1fe2",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

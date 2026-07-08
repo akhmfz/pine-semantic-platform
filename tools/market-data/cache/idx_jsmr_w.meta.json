@@ -1,0 +1,13 @@
+{
+  "symbol": "JSMR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:37.166294",
+  "sha256": "a8be2148ccc021c215d9a817af65114ab5cac0e458f7e3ebd0ee83a69f1977a1",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

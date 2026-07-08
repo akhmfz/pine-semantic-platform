@@ -1,0 +1,16 @@
+{
+  "project": "papan-instrumen",
+  "schema": "1.1",
+  "validator": "1.2.0",
+  "semantic_hash": "4b9e5ed8ed1001f0",
+  "graph_hash": "d52c0b218d13151b",
+  "semantic_exists": true,
+  "graph_exists": true,
+  "timestamp": "2026-07-08T19:19:34+0700",
+  "checks": [
+    "schema",
+    "graph",
+    "golden",
+    "context"
+  ]
+}

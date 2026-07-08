@@ -1,0 +1,13 @@
+{
+  "symbol": "DOID",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:50.229347",
+  "sha256": "1e1f12fe85c82b1c42766e39c8813571a70d3acdaaf8b1b74e71091ef255762d",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

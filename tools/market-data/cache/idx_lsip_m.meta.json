@@ -1,0 +1,13 @@
+{
+  "symbol": "LSIP",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:56.872194",
+  "sha256": "22116c2d42a7ecd180800de83647075197ca15007e2b9f67d8f8f2f174591c81",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

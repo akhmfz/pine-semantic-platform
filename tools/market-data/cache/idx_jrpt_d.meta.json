@@ -1,0 +1,13 @@
+{
+  "symbol": "JRPT",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:38.532598",
+  "sha256": "c21c9bd3973d01e73c822f6bcea9c05c63f107185450f6a1f817a887073fde4d",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

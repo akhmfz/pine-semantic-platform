@@ -1,0 +1,13 @@
+{
+  "symbol": "EXCL",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:59.831265",
+  "sha256": "ac27085cde49726aa2dfee89b203aef99825fe173eed7ed0525ef47c6324cc87",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

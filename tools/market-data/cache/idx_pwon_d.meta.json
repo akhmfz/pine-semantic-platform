@@ -1,0 +1,13 @@
+{
+  "symbol": "PWON",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:24.969443",
+  "sha256": "b2f38112225cded9f45607fb1ed12b3a8fb02004a88e9db5a1522bf2e9985eb6",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

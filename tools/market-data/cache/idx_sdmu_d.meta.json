@@ -1,0 +1,13 @@
+{
+  "symbol": "SDMU",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:58.344289",
+  "sha256": "c2800c3782f22b1146e525fb9f1ce7aaba9c8d7073b3c3bb77e25009b30ac90e",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

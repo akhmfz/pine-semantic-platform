@@ -1,0 +1,13 @@
+{
+  "symbol": "RATU",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:48.582923",
+  "sha256": "0f064672b34568a5deaf3e0b38309335762c468916018c689a31c068d7ce4415",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

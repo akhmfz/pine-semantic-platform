@@ -1,0 +1,13 @@
+{
+  "symbol": "BMRI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:23.443379",
+  "sha256": "25178bb36127845056117d5448c8befb3ff8b420d1c8b4b8db3f5fdcb5c528b2",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

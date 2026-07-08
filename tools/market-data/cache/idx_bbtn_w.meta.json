@@ -1,0 +1,13 @@
+{
+  "symbol": "BBTN",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:08.949356",
+  "sha256": "1436a89d4339b857f0cabf3b30c107fd207d9d6918d6853ec89317cb76f1ffa7",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "LRNA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:55.884887",
+  "sha256": "87d79027529df823be9abcc338c9d1d80a333d7efe852160e3d63e0d6037563d",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

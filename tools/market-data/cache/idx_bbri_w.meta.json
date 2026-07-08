@@ -1,0 +1,13 @@
+{
+  "symbol": "BBRI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:06.764252",
+  "sha256": "73168cce936c14b07b2fcaeb8e15ed0c0bb90c4b2c36e396adfa2000d56df6ef",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "GEMS",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:06.030003",
+  "sha256": "6f742e12f0a010d2b014c5acd0e09c478a7cb63e64494659bfe7311345fb44ab",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

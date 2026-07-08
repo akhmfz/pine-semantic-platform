@@ -1,0 +1,13 @@
+{
+  "symbol": "NISP",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:30.025935",
+  "sha256": "972884a37e22142dbf70ca78dc902381cdd382d88ab37eecf940cec376e7b57a",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

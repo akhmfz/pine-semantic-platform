@@ -1,0 +1,13 @@
+{
+  "symbol": "SDRA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:00.188247",
+  "sha256": "8cc4519cb3e56ca2984f3e330eddec126c56c409ca4e42f9ac2dc16f0d17a3b8",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "AGRO",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:07:54.355632",
+  "sha256": "d410216c3aca5efb44b51837b4e0a110770b94367ca37c28984091b4824e7fc2",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

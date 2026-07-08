@@ -1,0 +1,13 @@
+{
+  "symbol": "SAGE",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:53.146274",
+  "sha256": "7a35f4c9d92f6661c3af5a5dac005c20354314716c7de8fe8f61a6215d358b81",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

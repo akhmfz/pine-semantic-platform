@@ -1,0 +1,13 @@
+{
+  "symbol": "HEAL",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:19.072823",
+  "sha256": "ee8efd786768056ab3f19a8f5820c9e3dc19d08c6f8e5084ba0d1c5c1505853b",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

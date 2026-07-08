@@ -1,0 +1,13 @@
+{
+  "symbol": "KKGI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:48.338902",
+  "sha256": "9231da70964317fd4355e00cf7ba032943de70306e608c1d67b4a22faf3e5110",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

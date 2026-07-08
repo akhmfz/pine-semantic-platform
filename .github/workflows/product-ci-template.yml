@@ -1,0 +1,50 @@
+# Product CI Template
+# Copy this to papan-instrumen/.github/workflows/ and papan-gerak/.github/workflows/
+# Adjust paths as needed.
+
+name: Product CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pine-semantic-platform
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ../pine-semantic-platform
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install npm dependencies
+        run: npm install
+
+      - name: Build Pine Script
+        run: bash build.sh
+
+      - name: Production validation
+        run: node tests/production/pipeline.mjs
+
+      - name: Scoring tests
+        run: |
+          for test in tests/scoring/*.mjs; do
+            node "$test"
+          done
+
+      - name: Lint
+        run: bash ../pine-semantic-platform/scripts/lint.sh

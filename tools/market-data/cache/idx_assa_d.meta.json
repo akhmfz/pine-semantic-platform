@@ -1,0 +1,13 @@
+{
+  "symbol": "ASSA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:07:59.944761",
+  "sha256": "1394b7aba10639fc9e1908e1a68090544353c89201ce0d0c8bd0c1f15e175ae4",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "WGSH",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:44.445696",
+  "sha256": "23db331db992f401184ba49bca3fbb98127536e3119062285b8e26dd8d333a15",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

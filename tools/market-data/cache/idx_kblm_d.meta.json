@@ -1,0 +1,13 @@
+{
+  "symbol": "KBLM",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:43.680851",
+  "sha256": "d694bcca715f955ce8799e4e1b16eefe65706a890f308e395c0f87030303d7dc",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

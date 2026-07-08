@@ -1,0 +1,13 @@
+{
+  "symbol": "ADRO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:58.005988",
+  "sha256": "b251e8cad759b42d8bee63736ed9861d443cd0491fb0a386cbc6abf7f6ce321c",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

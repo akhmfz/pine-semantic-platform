@@ -1,0 +1,13 @@
+{
+  "symbol": "KEEN",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:45.881733",
+  "sha256": "c61449e110b01d98be767ad1973902b3adcb8cc67030fadf015ad7639593b30b",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

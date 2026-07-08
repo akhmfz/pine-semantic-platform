@@ -1,0 +1,13 @@
+{
+  "symbol": "KIJA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:46.468841",
+  "sha256": "1ac0743e5c44d94183967aba6fae677cee51a4bc88a1d252a9f15c37b36bb9ce",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

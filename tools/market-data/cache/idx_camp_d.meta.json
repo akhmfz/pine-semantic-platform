@@ -1,0 +1,13 @@
+{
+  "symbol": "CAMP",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:36.250025",
+  "sha256": "018f121f1a03dfc90693617ce424daca68601f30b2c9c8bde2ca3697ab90e93e",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

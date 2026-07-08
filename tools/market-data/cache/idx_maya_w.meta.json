@@ -1,0 +1,13 @@
+{
+  "symbol": "MAYA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:05.057426",
+  "sha256": "87188adba6ceddfe0dd22ae88cbeec5038c01d9e6ea1e9e67d7c6853266e3d77",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

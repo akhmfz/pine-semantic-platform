@@ -1,0 +1,13 @@
+{
+  "symbol": "ELTY",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:55.759106",
+  "sha256": "3c352bf3911cfd182320727235d5bff5915f190216ed08ce7d20e1ca6178994f",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

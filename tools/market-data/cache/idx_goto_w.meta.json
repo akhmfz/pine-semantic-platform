@@ -1,0 +1,13 @@
+{
+  "symbol": "GOTO",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:14.626700",
+  "sha256": "41640aa9631d5552a081dce3f47ff80f891e4b0949ccb6f406f6e105f4e6ee28",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

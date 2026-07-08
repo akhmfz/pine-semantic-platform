@@ -1,0 +1,13 @@
+{
+  "symbol": "BJBR",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:18.470744",
+  "sha256": "ae67afdad06847cf1d4bca1aec8200bcda2f756fa3743706eeafc72efc1988cf",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

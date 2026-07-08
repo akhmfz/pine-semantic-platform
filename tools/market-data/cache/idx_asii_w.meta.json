@@ -1,0 +1,13 @@
+{
+  "symbol": "ASII",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:25.834442",
+  "sha256": "bee6e17b7369d7854a4067ab98739b834f40a7f1cb58271473b0850823620594",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

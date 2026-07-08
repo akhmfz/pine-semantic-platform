@@ -1,0 +1,13 @@
+{
+  "symbol": "SMRA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:11.206052",
+  "sha256": "2b50c390ca4af7eb060549cada0007a66bf2a01d7dd161cb32fcd62e126188c4",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

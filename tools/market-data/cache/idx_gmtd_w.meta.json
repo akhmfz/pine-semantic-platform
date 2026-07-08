@@ -1,0 +1,13 @@
+{
+  "symbol": "GMTD",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:12.369977",
+  "sha256": "fe2c30319a6a4948d7165a0570721a575050a877ae6d34587f1bb6f9dab6b190",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "BJTM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:19.828729",
+  "sha256": "0daec0a366813c490aaa5f7368a6850e87b5f0dcc225f8889eee0ec073c9ebcc",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

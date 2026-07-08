@@ -1,0 +1,13 @@
+{
+  "symbol": "NICE",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:27.348669",
+  "sha256": "c701f7110e30ad09d1b4dae9f4f20a2b9b547de745cfb95af5aecc054916338c",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

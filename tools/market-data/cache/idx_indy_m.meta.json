@@ -1,0 +1,13 @@
+{
+  "symbol": "INDY",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:32.087044",
+  "sha256": "e76a2942e663e140fc84e0c452e73438d1a2cb2460b05dcb74dc9a306c08a9e8",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

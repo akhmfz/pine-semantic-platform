@@ -1,0 +1,13 @@
+{
+  "symbol": "BPTR",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:27.678899",
+  "sha256": "e8679649cba6a8708b140c54089b97862ef9b4df123b5801c90b3d09346cd49c",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

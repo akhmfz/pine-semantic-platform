@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pine-semantic-platform"
+version = "2.0.0"
+description = "Pine Script Developer Platform — AST parsing, semantic queries, context assembly, validation, and research integration"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Akhmfz"},
+]
+keywords = ["pine-script", "tradingview", "semantic", "ast", "validation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Code Generators",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+dependencies = [
+    "pynescript>=0.1.0",
+    "antlr4-python3-runtime>=4.9",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "mypy>=1.0",
+]
+research = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "ta>=0.11",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Akhmfz/pine-semantic-platform"
+Repository = "https://github.com/Akhmfz/pine-semantic-platform"
+Documentation = "https://github.com/Akhmfz/pine-semantic-platform/tree/main/docs"
+
+[project.scripts]
+pine-query = "scripts.pine_query_cli:main"
+pine-context = "scripts.pine_context:main"
+pine-validate = "scripts.pine_validate:main"
+pine-extract = "scripts.extract_ast:main"
+pine-inject-graph = "scripts.inject_graph:main"
+pine-validate-semantic = "scripts.validate_semantic:main"
+pine-vault-fix = "scripts.vault_fix:main"
+pine-version = "scripts._version:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts", "scripts.*", "pine_query", "pine_query.*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "*.sh", "*.yaml"]

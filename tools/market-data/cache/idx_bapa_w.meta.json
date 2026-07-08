@@ -1,0 +1,13 @@
+{
+  "symbol": "BAPA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:05.794820",
+  "sha256": "b6cfaae08834bf33a7be79ae07d2769c25d99af1ffef52de10573872d15f6943",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

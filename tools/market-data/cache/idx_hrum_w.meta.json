@@ -1,0 +1,13 @@
+{
+  "symbol": "HRUM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:22.821095",
+  "sha256": "b2da9df990f3b740fe33933e0a47ddb6c32a3936d695f18aa528cfb383b039f7",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

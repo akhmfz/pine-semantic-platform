@@ -1,0 +1,13 @@
+{
+  "symbol": "BNLI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:25.792538",
+  "sha256": "6bc194f8373408cf4b9fcf7f5d8426e9a7e4f6aec442e6e24753de2b2dd4238c",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

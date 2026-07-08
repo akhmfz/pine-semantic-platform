@@ -1,0 +1,13 @@
+{
+  "symbol": "BABP",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:03.557897",
+  "sha256": "c33732ba925ea8406c726d4107a42063b28ea1f06a00b4e8bff79aee88bc3c71",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

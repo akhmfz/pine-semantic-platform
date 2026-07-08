@@ -1,0 +1,13 @@
+{
+  "symbol": "MCAS",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:05.972033",
+  "sha256": "e45ffa02c2da10750224441e5d9f1fdddeed828599b59cd7e1f23e1d2eebab92",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

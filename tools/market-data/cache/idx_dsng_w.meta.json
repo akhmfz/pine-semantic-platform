@@ -1,0 +1,13 @@
+{
+  "symbol": "DSNG",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:52.013488",
+  "sha256": "cb6ace99f69e9114f5afe8cefe9f02b1adf3383433daca031deff140c5cdbc59",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

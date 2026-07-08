@@ -1,0 +1,13 @@
+{
+  "symbol": "PANI",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:33.228690",
+  "sha256": "5532c6f3a8bf53476632cc11cd2ddfe78ba518981cd4779a8d4f44454f4fc5b9",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

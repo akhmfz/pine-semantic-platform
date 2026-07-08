@@ -1,0 +1,13 @@
+{
+  "symbol": "SKLT",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:06.003105",
+  "sha256": "be4fd00b028d4e0b3aa14f84255fcb9637a5b9cccf5da8c05624e928d7101ed1",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "UNSP",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:40.652980",
+  "sha256": "266785076b249c4d8e4df57818e51e7ffc052047f3833625c357fd2daa4ed567",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

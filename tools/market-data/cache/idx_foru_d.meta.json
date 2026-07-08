@@ -1,0 +1,13 @@
+{
+  "symbol": "FORU",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 245,
+  "fetched_at": "2026-07-09T00:09:00.339594",
+  "sha256": "36f2012ebae9ac314e27dba8f1379cc61036cfedd85f9f4e0dcd07d37045bcab",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "VOKS",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:42.192959",
+  "sha256": "1a6a976361b68794a82c7f0a689ee83f60cfef33528ddc3a598d50d3a82e84e3",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

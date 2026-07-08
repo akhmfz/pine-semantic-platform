@@ -1,0 +1,13 @@
+{
+  "symbol": "COCO",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:41.036755",
+  "sha256": "8e4e412961c1efbe3710228b0dc925d460d54e54ab6335fc0bd630aec06a7372",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

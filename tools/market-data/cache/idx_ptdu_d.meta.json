@@ -1,0 +1,13 @@
+{
+  "symbol": "PTDU",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 246,
+  "fetched_at": "2026-07-09T00:10:44.413884",
+  "sha256": "39765882054a0b7518706a65891c08de0821111328721b90a339436bb11efd36",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-07 00:00:00"
+  }
+}

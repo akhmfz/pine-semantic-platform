@@ -1,0 +1,17 @@
+{
+  "name": "pine-semantic-platform",
+  "version": "1.0.0",
+  "description": "Pine Script Semantic Platform — AST parsing, semantic queries, context assembly, validation, and experiment framework",
+  "private": true,
+  "scripts": {
+    "build": "bash build.sh",
+    "test": "node tests/pinets-verify.mjs && python3 tests/run_golden.py",
+    "lint": "bash scripts/lint.sh",
+    "extract": "python3 scripts/extract_ast.py",
+    "validate": "python3 scripts/pine_validate.py",
+    "query": "python3 scripts/pine_query.py"
+  },
+  "devDependencies": {
+    "pinets": "^0.9.27"
+  }
+}

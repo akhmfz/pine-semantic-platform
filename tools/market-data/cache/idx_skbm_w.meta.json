@@ -1,0 +1,13 @@
+{
+  "symbol": "SKBM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:11:04.614398",
+  "sha256": "4955d0757a276dcff77ad412bc452d30ae53145bd8bbb2e8056a98246c33b71d",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "BIRD",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:15.673135",
+  "sha256": "b9828ea32570648e597a63908160cd0315f32ead78ae9ae88e0ddb8b169e3c2a",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

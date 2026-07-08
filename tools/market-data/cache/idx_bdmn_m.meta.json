@@ -1,0 +1,13 @@
+{
+  "symbol": "BDMN",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:12.097043",
+  "sha256": "7a0374a686908afaaec626a030915c042dac9ac59efd8ac3d98c903b622210b3",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "INPC",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:32.666648",
+  "sha256": "6c2cd2a42af185001fa08069c1eca046d2be76972db7ce77ab143e54f27ad0ef",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

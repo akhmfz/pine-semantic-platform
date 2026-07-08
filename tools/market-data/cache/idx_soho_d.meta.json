@@ -1,0 +1,13 @@
+{
+  "symbol": "SOHO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:14.015255",
+  "sha256": "1edc51b9fc121819ae2df273a2dc0e5678ed208a255deb75629e33f16e66f4b4",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

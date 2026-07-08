@@ -1,0 +1,13 @@
+{
+  "symbol": "PALM",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:32.282926",
+  "sha256": "9581eee44b676aa07c17b9889ec9b8464f9830a6787ed397276a55bd2765c01b",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

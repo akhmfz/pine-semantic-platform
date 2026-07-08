@@ -1,0 +1,13 @@
+{
+  "symbol": "KREN",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:49.866711",
+  "sha256": "0e5e99400f2adbb5c4520f8ff42a4d3cd271e608e85ceae7a2c94421da968220",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

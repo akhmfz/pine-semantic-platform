@@ -1,0 +1,13 @@
+{
+  "symbol": "PTBA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:08.698991",
+  "sha256": "d58811de1ae2e3ea6df4465b949469a6c9f73a7ddd496145d7df9f3fa3f8bafe",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "TAMU",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:20.996168",
+  "sha256": "3a0669ab5287ff751c33717e9a67d5d90ac46bb79c1d70b1de2fc098c879e8fa",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

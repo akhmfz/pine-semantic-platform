@@ -1,0 +1,13 @@
+{
+  "symbol": "ITMG",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:14.347861",
+  "sha256": "d6ad8ef28d6ea2cd98267344dca7dd24165db7dc0fed6b304e970cb0cb4facd0",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

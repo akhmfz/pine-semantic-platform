@@ -1,0 +1,13 @@
+{
+  "symbol": "HMSP",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:09:21.040323",
+  "sha256": "f3e1fc0e8d11e13183a2e3ab7bc02b22b06fb3527043824eeb34361217582c25",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

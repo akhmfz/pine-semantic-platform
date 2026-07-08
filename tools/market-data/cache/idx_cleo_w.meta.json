@@ -1,0 +1,13 @@
+{
+  "symbol": "CLEO",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:39.302920",
+  "sha256": "5a8313eaedb280ca57d8165046c8a6e2847182f57098e89a96c8d75760ba4c5d",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

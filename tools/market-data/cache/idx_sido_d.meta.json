@@ -1,0 +1,13 @@
+{
+  "symbol": "SIDO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:01.275594",
+  "sha256": "bec4aac2f2de360d7a548250ff87ef6162d25632af0c61950f5d3158ce3baa43",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

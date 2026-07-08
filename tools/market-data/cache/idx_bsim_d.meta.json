@@ -1,0 +1,13 @@
+{
+  "symbol": "BSIM",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:29.507925",
+  "sha256": "fd7510b2f4a54ef317d5969ccb7050a8764e6a2acdbfb591f527fb04f1e4a59c",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

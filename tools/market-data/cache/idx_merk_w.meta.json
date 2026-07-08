@@ -1,0 +1,13 @@
+{
+  "symbol": "MERK",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:07.850201",
+  "sha256": "ebe5f54d590097a98fb70926501760d043eef63368a940c9572e9916f22aa516",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

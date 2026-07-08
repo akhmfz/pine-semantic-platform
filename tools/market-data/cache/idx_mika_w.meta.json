@@ -1,0 +1,13 @@
+{
+  "symbol": "MIKA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:11.878738",
+  "sha256": "0d955c40f4997845ac669e72f783c3b6083f0d727f68e9064ae027d5e6b4595c",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

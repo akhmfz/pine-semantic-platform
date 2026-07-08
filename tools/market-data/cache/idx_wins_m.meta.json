@@ -1,0 +1,13 @@
+{
+  "symbol": "WINS",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:11:49.958320",
+  "sha256": "db821e7223d67b2aa4a40b7ce12f834503f9fcb6e65f374110e150f29e73886b",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

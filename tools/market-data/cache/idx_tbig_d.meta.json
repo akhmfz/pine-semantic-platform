@@ -1,0 +1,13 @@
+{
+  "symbol": "TBIG",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:25.226731",
+  "sha256": "bf5d0a3656ad9e5c720afcc4817e3d168350b69cea6e61231b7a5e3f21214125",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

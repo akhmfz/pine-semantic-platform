@@ -1,0 +1,13 @@
+{
+  "symbol": "DVLA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:55.252201",
+  "sha256": "ff46fa29ff93fa4f1dca24b720c658a4b4c11834c7015551965b5b2fef945033",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

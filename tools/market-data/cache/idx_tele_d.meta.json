@@ -1,0 +1,13 @@
+{
+  "symbol": "TELE",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 246,
+  "fetched_at": "2026-07-09T00:11:28.355142",
+  "sha256": "9264ba2c0919e27886f1a206b4eb2c9ee2aa068598d6387706b267c5cf7fb607",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-07 00:00:00"
+  }
+}

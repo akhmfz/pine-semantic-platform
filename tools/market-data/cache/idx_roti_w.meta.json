@@ -1,0 +1,13 @@
+{
+  "symbol": "ROTI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:50.901705",
+  "sha256": "09288ec56d170e0598c9e100862d8892e8d1ded410883e3ca23e4b840f114cdc",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

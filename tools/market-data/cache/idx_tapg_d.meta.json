@@ -1,0 +1,13 @@
+{
+  "symbol": "TAPG",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:22.507418",
+  "sha256": "9c0b28e4176fa9051362a36595d3d90c8ac803809a1aadced6bd490200de4320",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

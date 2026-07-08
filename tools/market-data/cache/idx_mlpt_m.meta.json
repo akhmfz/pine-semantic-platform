@@ -1,0 +1,13 @@
+{
+  "symbol": "MLPT",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:16.368922",
+  "sha256": "460184dc9b2f56864a9fe240306a57ee718dde14c6d8815dd3fb7c523ed99228",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

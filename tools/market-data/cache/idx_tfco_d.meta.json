@@ -1,0 +1,13 @@
+{
+  "symbol": "TFCO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 245,
+  "fetched_at": "2026-07-09T00:11:29.717316",
+  "sha256": "549787d78e7c94e210219cc61da078ac3f3dfeca7b6fea9954d6a166a9542272",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

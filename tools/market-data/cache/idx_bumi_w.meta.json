@@ -1,0 +1,13 @@
+{
+  "symbol": "BUMI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:08:33.923294",
+  "sha256": "a05da127d51414ff0f8f16bbf679068878967acd431768ba3d0b6772c45d769f",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

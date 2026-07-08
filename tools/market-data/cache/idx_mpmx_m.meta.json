@@ -1,0 +1,13 @@
+{
+  "symbol": "MPMX",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:20.259979",
+  "sha256": "d3c93abc74d7f8afbd3334ed4cea4d87bf418397933467c138138043dd7549ee",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

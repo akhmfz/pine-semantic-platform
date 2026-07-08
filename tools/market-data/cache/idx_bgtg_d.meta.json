@@ -1,0 +1,13 @@
+{
+  "symbol": "BGTG",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:12.628364",
+  "sha256": "b4eb3c11358eff6d49ab3b8715131d0e33ee24871606f7fce907a96d104100ed",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

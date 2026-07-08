@@ -1,0 +1,13 @@
+{
+  "symbol": "GPRA",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:16.431155",
+  "sha256": "1f803cde8ca87c6b54f3b93790fdb39dd4ac547416128924a154f6e5ad0dc9a4",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

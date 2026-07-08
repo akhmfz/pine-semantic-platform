@@ -1,0 +1,13 @@
+{
+  "symbol": "EMTK",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:59.275973",
+  "sha256": "87a479ecfe484511f3b2a8ea13f548e9bf740ac8d712556145e5091a881d957e",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

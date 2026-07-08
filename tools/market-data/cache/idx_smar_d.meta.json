@@ -1,0 +1,13 @@
+{
+  "symbol": "SMAR",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:07.071515",
+  "sha256": "95cf1dc5fc7b514da958df7ffbad7ce430f9a2c926d11c279139cf3e28c37508",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

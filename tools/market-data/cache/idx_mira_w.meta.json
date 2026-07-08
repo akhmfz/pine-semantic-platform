@@ -1,0 +1,13 @@
+{
+  "symbol": "MIRA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:13.191446",
+  "sha256": "e352ae3e29ef83d0a102c43f7dd54379eb00c4743e85811ca7168e4a97c176e8",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

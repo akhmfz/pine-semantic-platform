@@ -1,0 +1,13 @@
+{
+  "symbol": "BISI",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:17.489455",
+  "sha256": "567c55d87c6b2b662683671ce425a49acdfd1c6551abb7dae8205b80b1aaedca",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

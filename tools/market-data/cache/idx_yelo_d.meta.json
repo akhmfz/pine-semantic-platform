@@ -1,0 +1,13 @@
+{
+  "symbol": "YELO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:50.455876",
+  "sha256": "bef2e3be2cfe6c42ae2e40234345e97c431905608d155f54c77f79ff5c3bceca",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

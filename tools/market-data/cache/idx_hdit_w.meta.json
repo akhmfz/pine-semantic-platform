@@ -1,0 +1,13 @@
+{
+  "symbol": "HDIT",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:17.330913",
+  "sha256": "0a63598be68f27d9259d3c7984bd722c0b5d0d09d8b33b0e02b0a1a9b2bde059",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

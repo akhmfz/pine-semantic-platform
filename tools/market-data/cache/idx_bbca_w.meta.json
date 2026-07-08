@@ -1,0 +1,13 @@
+{
+  "symbol": "BBCA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:01:57.688521",
+  "sha256": "f6d78eccb7c8dbdbc60c7d47881f8b6e1de40bb4e244ac7b22d816d0f6375306",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

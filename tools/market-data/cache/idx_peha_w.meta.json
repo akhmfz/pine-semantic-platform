@@ -1,0 +1,13 @@
+{
+  "symbol": "PEHA",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:10:36.475643",
+  "sha256": "5151a6e97548baa0ec7a9c94245e69d56e9154d40ddc7919646c333e7d530995",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "BMRI",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:02:24.925593",
+  "sha256": "59a4ab3679c4164933b43e8f63a291eb531466ff280f07508345e3ab2a65858b",
+  "date_range": {
+    "start": "2016-10-31 02:00:00",
+    "end": "2026-07-06 02:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "ULTJ",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:37.561983",
+  "sha256": "47b79cbdd473ef57f43e904dc41d02277889a6aa4a7099e4c69a3d6bb3c24b50",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "MYOH",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:10:24.489753",
+  "sha256": "5c1e61cbcddc70975c69662845b491d001ba4bdc1d26a4e0ec615350fbdca97a",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

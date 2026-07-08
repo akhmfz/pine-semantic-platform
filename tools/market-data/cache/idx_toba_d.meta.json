@@ -1,0 +1,13 @@
+{
+  "symbol": "TOBA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:31.966115",
+  "sha256": "c7065ddaaab4af89c6e6430c7756a112eac7ab113c2d9d6641391cab0d0e0195",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

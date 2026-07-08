@@ -1,0 +1,13 @@
+{
+  "symbol": "AUTO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:01.359462",
+  "sha256": "69b264383ea30d3b5d8b1eda3f52d08e7d41ee1e861dfa477c383fb70df4a8d9",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "BYAN",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:08:35.705465",
+  "sha256": "5159a909b1d92d036967ad799dee0f35c2f1ca8858ec7824b6dc40f4842a6fe8",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

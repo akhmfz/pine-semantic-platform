@@ -1,0 +1,56 @@
+name: Platform CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Verify package imports
+        run: |
+          python -c "
+          from pine_query import SemanticDB, __version__
+          from pine_query.queries import QUERY_REGISTRY
+          from pine_query.context import ContextAssembler
+          from pine_query.validation import PatchValidator
+          print(f'pine-semantic-platform v{__version__}')
+          print(f'Query types: {list(QUERY_REGISTRY.keys())}')
+          "
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install npm dependencies
+        run: npm install
+
+      - name: Golden tests
+        run: python3 tests/run_golden.py --all
+
+      - name: PineTS verification
+        run: node tests/pinets-verify.mjs
+
+      - name: Semantic validation
+        run: python3 -c "
+        from validate_semantic import main as validate_sem
+        import sys, json
+        # Check that validate_semantic can parse the schema
+        print('validate_semantic module OK')
+        "

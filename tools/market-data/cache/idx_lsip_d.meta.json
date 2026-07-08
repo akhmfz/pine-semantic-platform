@@ -1,0 +1,13 @@
+{
+  "symbol": "LSIP",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:03:38.985189",
+  "sha256": "d26f1d81db72fd95e7d871420c455931ca3e97ac9d1d98f339b6fbe4500952b6",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

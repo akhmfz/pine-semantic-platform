@@ -1,0 +1,13 @@
+{
+  "symbol": "MGRO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:10.123063",
+  "sha256": "27cf01f70906cdb42c3f87d22a3ebbc99bf1e55c1b9e2dce9025b5b1f8e16a66",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

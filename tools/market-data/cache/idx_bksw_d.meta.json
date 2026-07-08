@@ -1,0 +1,13 @@
+{
+  "symbol": "BKSW",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:08:22.031831",
+  "sha256": "098bae67a253e9a1c807c8c699cccf577db09b9d5f0b8ad6af733040b2946644",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

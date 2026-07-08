@@ -1,0 +1,13 @@
+{
+  "symbol": "LUCK",
+  "exchange": "IDX",
+  "interval": "W",
+  "provider": "yfinance",
+  "bars": 53,
+  "fetched_at": "2026-07-09T00:09:58.186806",
+  "sha256": "e2771b8dd517458a2b255ad6a4ab1fa1a8cdf25f891425d60ef019f1bf7dbb16",
+  "date_range": {
+    "start": "2025-07-07 00:00:00",
+    "end": "2026-07-06 00:00:00"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "symbol": "LPIN",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:53.509499",
+  "sha256": "f5b6a469e6e736788c61d7f34eab8012b27c29847a57af372bb2cc2374a2fd73",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}

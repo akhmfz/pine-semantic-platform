@@ -1,0 +1,13 @@
+{
+  "symbol": "TBLA",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:11:26.654572",
+  "sha256": "a04d33b7b08e08cc75f789ea3c7b5e8717bc7b21eddaf0f96d5d14cc89b29c80",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

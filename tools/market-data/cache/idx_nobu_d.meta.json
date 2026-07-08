@@ -1,0 +1,13 @@
+{
+  "symbol": "NOBU",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:10:30.528210",
+  "sha256": "a0d219f42ae9c149d38b2edb91986b89025c1cd965e02e08bedba8a6dd7bd29f",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

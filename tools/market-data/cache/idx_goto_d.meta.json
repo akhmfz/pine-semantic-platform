@@ -1,0 +1,13 @@
+{
+  "symbol": "GOTO",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "tvdatafeed",
+  "bars": 500,
+  "fetched_at": "2026-07-09T00:04:42.957436",
+  "sha256": "6da246078155eeff8eebded0b703ac65d4bf16e64618b8ca3078b34ea8ea086d",
+  "date_range": {
+    "start": "2024-05-31 02:00:00",
+    "end": "2026-07-08 02:00:00"
+  }
+}

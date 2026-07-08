@@ -1,0 +1,13 @@
+{
+  "symbol": "ADMR",
+  "exchange": "IDX",
+  "interval": "D",
+  "provider": "yfinance",
+  "bars": 244,
+  "fetched_at": "2026-07-09T00:07:48.480235",
+  "sha256": "397db3d3128a09c918f5ba08c0acffdfe9f1073788a9e9cba205c4a7aac4fa8c",
+  "date_range": {
+    "start": "2025-07-08 00:00:00",
+    "end": "2026-07-08 00:00:00"
+  }
+}

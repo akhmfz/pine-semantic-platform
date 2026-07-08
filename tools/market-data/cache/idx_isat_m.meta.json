@@ -1,0 +1,13 @@
+{
+  "symbol": "ISAT",
+  "exchange": "IDX",
+  "interval": "M",
+  "provider": "yfinance",
+  "bars": 12,
+  "fetched_at": "2026-07-09T00:09:36.069766",
+  "sha256": "fb8154bbf0457e6d3fc52457438b02fc94d2cf95651591f4f4ea1afcb842f9d6",
+  "date_range": {
+    "start": "2025-08-01 00:00:00",
+    "end": "2026-07-01 00:00:00"
+  }
+}
