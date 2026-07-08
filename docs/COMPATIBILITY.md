@@ -4,9 +4,10 @@
 
 ## Current
 
-| Platform | Papan Instrumen | Papan Gerak |
-|----------|-----------------|-------------|
-| 1.0.x    | 1.3.x           | 0.2.x       |
+| Platform | Papan Instrumen | Papan Gerak | Status |
+|----------|-----------------|-------------|--------|
+| 2.0.x    | 1.2+            | 1.2+        | ✅ Active |
+| 1.0.x    | 1.3.x           | 0.2.x       | ⏳ Legacy |
 
 ## Rules
 
@@ -36,4 +37,5 @@ python3 ../pine-semantic-platform/tests/run_golden.py --project pg
 
 | Platform | Date | Changes | PI Compat | PG Compat |
 |----------|------|---------|-----------|-----------|
+| 2.0.0    | 2026-07-09 | Proper Python package, CLI entry points, GitHub release, research platform | 1.2+ | 1.2+ |
 | 1.0.0    | 2026-07-08 | Initial extraction from papan-instrumen | 1.3.x | 0.2.x |
