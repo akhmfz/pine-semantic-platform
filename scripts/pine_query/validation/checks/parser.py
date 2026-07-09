@@ -1,6 +1,6 @@
-"""ParserCheck — run extract_ast.py, verify no crash / parse errors."""
+"""ParserCheck — verify pine_semantic.json exists and is valid JSON."""
 
-import subprocess
+import json
 import os
 from . import CheckResult
 
@@ -12,38 +12,40 @@ class ParserCheck:
     produces = "semantic_raw"
 
     def run(self, workspace: str, artifacts: dict) -> CheckResult:
-        script = os.path.join(workspace, "scripts", "extract_ast.py")
-        if not os.path.exists(script):
+        out = os.path.join(workspace, "pine_semantic.json")
+        if not os.path.exists(out):
             return CheckResult(
                 name=self.name, passed=False, status="ERROR",
-                details={}, error=f"extract_ast.py not found in {workspace}")
+                details={"expected": out},
+                error="pine_semantic.json not found — run pine-extract first")
 
         try:
-            result = subprocess.run(
-                ["python", script, "--project-dir", workspace],
-                capture_output=True, text=True, timeout=300,
-                cwd=workspace)
-        except subprocess.TimeoutExpired:
-            return CheckResult(
-                name=self.name, passed=False, status="ERROR",
-                details={}, error="Parser timed out (300s)")
-
-        output_path = os.path.join(workspace, "pine_semantic.json")
-        json_exists = os.path.exists(output_path)
-
-        if result.returncode != 0:
+            with open(out) as f:
+                data = json.load(f)
+        except (json.JSONDecodeError, OSError) as e:
             return CheckResult(
                 name=self.name, passed=False, status="FAIL",
-                details={"returncode": result.returncode,
-                         "stderr": result.stderr[-2000:]},
-                error="extract_ast.py exited with non-zero code")
+                details={}, error=f"Invalid pine_semantic.json: {e}")
 
-        if not json_exists:
+        required = ["schema", "file_count", "files", "totals"]
+        missing = [k for k in required if k not in data]
+        if missing:
             return CheckResult(
                 name=self.name, passed=False, status="FAIL",
-                details={"expected": output_path},
-                error="pine_semantic.json not produced")
+                details={"missing_keys": missing},
+                error=f"pine_semantic.json missing keys: {missing}")
+
+        if data.get("file_count", 0) == 0:
+            return CheckResult(
+                name=self.name, passed=False, status="FAIL",
+                details={"file_count": 0},
+                error="pine_semantic.json has zero files parsed")
 
         return CheckResult(
             name=self.name, passed=True, status="PASS",
-            details={"returncode": 0, "output": output_path})
+            details={
+                "file_count": data["file_count"],
+                "totals": data.get("totals", {}),
+                "schema": data.get("schema", ""),
+                "path": out,
+            })
